@@ -1,0 +1,16 @@
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\bin\Debug\net9.0-windows\Projeto_PBD.exe
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\bin\Debug\net9.0-windows\Projeto_PBD.deps.json
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\bin\Debug\net9.0-windows\Projeto_PBD.runtimeconfig.json
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\bin\Debug\net9.0-windows\Projeto_PBD.dll
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\bin\Debug\net9.0-windows\Projeto_PBD.pdb
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\Projeto_PBD.csproj.GenerateResource.cache
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\Projeto_PBD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\Projeto_PBD.AssemblyInfoInputs.cache
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\Projeto_PBD.AssemblyInfo.cs
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\Projeto_PBD.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\Projeto_PBD.dll
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\refint\Projeto_PBD.dll
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\Projeto_PBD.pdb
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\Projeto_PBD.genruntimeconfig.cache
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\ref\Projeto_PBD.dll
+C:\Users\Aluno\Desktop\Projeto_PBD\Projeto_PBD\obj\Debug\net9.0-windows\Projeto_PBD.Form1.resources
